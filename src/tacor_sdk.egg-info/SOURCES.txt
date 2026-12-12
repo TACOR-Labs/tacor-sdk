@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/tacor_core/__init__.py
+src/tacor_core/types.py
+src/tacor_data/__init__.py
+src/tacor_data/schema.py
+src/tacor_math/__init__.py
+src/tacor_math/kinematics.py
+src/tacor_sdk.egg-info/PKG-INFO
+src/tacor_sdk.egg-info/SOURCES.txt
+src/tacor_sdk.egg-info/dependency_links.txt
+src/tacor_sdk.egg-info/top_level.txt
+tests/test_sdk.py
